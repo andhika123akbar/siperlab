@@ -1,6 +1,7 @@
 <?php
+require_once 'backend/config.php';
 session_start();
 session_destroy();
-header('Location: login.php');
+header('Location: ' . BASE_URL . 'login.php');
 exit;
 ?>

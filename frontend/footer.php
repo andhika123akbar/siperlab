@@ -1,13 +1,14 @@
 </main>
 </div>
-<script src="main.js"></script>
+<!-- Pemanggilan JS yang sudah di-fix -->
+<script src="<?= BASE_URL ?>frontend/main.js"></script>
 <script>
     document.addEventListener("DOMContentLoaded", function () {
         const themeToggleBtn = document.getElementById('themeToggle');
         const themeIcon = document.getElementById('themeIcon');
         const themeText = document.getElementById('themeText');
         const htmlElement = document.documentElement;
-
+        
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme === 'dark') {
             htmlElement.setAttribute('data-theme', 'dark');
