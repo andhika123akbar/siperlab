@@ -1,0 +1,11 @@
+# Mengabaikan file Brankas Rahasia (Wajib!)
+config.php
+
+# Mengabaikan file log dan error bawaan server
+*.log
+error_log
+
+# Mengabaikan file konfigurasi code editor (opsional)
+.vscode/
+.idea/
+.DS_Store
